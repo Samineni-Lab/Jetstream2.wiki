@@ -1,4 +1,4 @@
-#DEBUGGING: 
+# DEBUGGING: 
 1. Check Volume Mounting:
 Ensure that the volume /media/volumes/Stim_DGCmice is properly mounted and accessible. You can do this by running:
 ````
